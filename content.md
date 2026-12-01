@@ -20,6 +20,6 @@ This will render as:
 
 ![Description of the image](resources/image.png)
 
-In the example below, a path is given to an image file that does not exist. Note how the browser displays the alternative text instead:
+If an image cannot be found at the specified `src`{.html} URL, the browser will display the alternative text provided in the `alt`{.html} attribute instead, which will look something like this:
 
-![Description of the image](resources/nonexistent.png)
+![An error showing a generic logo and the alt text of an image.](resources/unknown_image_error_display.png)
