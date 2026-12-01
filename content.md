@@ -18,8 +18,8 @@ The following code demonstrates how to use the `<img>`{.html} tag:
 
 This will render as:
 
-<img src="resources/image.png" alt="Description of the image">
+![Description of the image](resources/image.png)
 
 In the example below, a path is given to an image file that does not exist. Note how the browser displays the alternative text instead:
 
-<img src="resources/nonexistent.png" alt="Description of the image">
+![Description of the image](resources/nonexistent.png)
